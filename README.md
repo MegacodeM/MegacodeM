@@ -1,86 +1,77 @@
-<h1 align="center">Hola, soy Marco Adriel 👋</h1>
-
-<h3 align="center">Desarrollo web · Backend · Sistemas de gestión</h3>
-
-<p align="center">
-  <strong>C# / .NET &nbsp; • &nbsp; PHP &nbsp; • &nbsp; SQL Server / MySQL</strong>
-</p>
+<h1 align="center">Marco Adriel · MegacodeM</h1>
+<p align="center"><strong>Desarrollo full stack · Aplicaciones móviles · Ciencia de datos</strong></p>
 
 <p align="center">
-  Construyo aplicaciones web para organizar información y simplificar procesos.
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" width="38" height="38" alt="C#" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" width="38" height="38" alt=".NET" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="38" height="38" alt="TypeScript" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="38" height="38" alt="React" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="38" height="38" alt="Python" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Dark.svg" width="38" height="38" alt="PHP" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="38" height="38" alt="PostgreSQL" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cloudflare-Dark.svg" width="38" height="38" alt="Cloudflare" />
 </p>
 
----
-
-## 👨‍💻 Sobre mí
-
-Soy **Marco Adriel**, desarrollador detrás de **MegacodeM**. Mi trabajo en GitHub se centra en aplicaciones de gestión: desde el registro de ingresos y gastos hasta la administración de un gimnasio.
-
-Combino **lógica de negocio, bases de datos e interfaces web**. En mis proyectos utilizo ASP.NET Core MVC y PHP, con estructuras que separan las responsabilidades del código.
-
-## 🛠️ Tecnologías y herramientas
-
-<p>
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" alt="C#" title="C#" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" alt=".NET" title=".NET" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Dark.svg" alt="PHP" title="PHP" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" alt="MySQL" title="MySQL" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" alt="HTML5" title="HTML5" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" alt="CSS3" title="CSS3" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JQuery.svg" alt="jQuery" title="jQuery" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" alt="Git" title="Git" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" alt="GitHub" title="GitHub" width="44" height="44" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VisualStudio-Dark.svg" alt="Visual Studio" title="Visual Studio" width="44" height="44" />
-</p>
-
-**Backend:** C#, .NET 10, ASP.NET Core MVC y PHP.  
-**Datos:** SQL Server, MySQL y Entity Framework Core.  
-**Frontend:** HTML, CSS, JavaScript, Razor, Bootstrap y jQuery.  
-**Pruebas:** MSTest y Moq.
-
-## 🚀 Proyectos destacados
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>💰 Control de gastos</h3>
-<p>Aplicación web para registrar ingresos y gastos, organizar categorías y consultar un resumen financiero.</p>
-<ul>
-<li>Autenticación con ASP.NET Core Identity.</li>
-<li>Balance, movimientos recientes y gráficos con Chart.js.</li>
-<li>Capas Domain, Infrastructure y Web, con pruebas unitarias.</li>
-</ul>
-<p><strong>C# · ASP.NET Core · EF Core · SQL Server</strong></p>
-<p><a href="https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS"><strong>Explorar proyecto →</strong></a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🏋️ Gestión de gimnasio</h3>
-<p>Sistema web para centralizar la administración de socios y las operaciones de un gimnasio.</p>
-<ul>
-<li>Socios, planes, suscripciones y asistencia.</li>
-<li>Control de caja, gastos y seguimiento del progreso.</li>
-<li>Carnets en PDF con código QR.</li>
-</ul>
-<p><strong>PHP · MySQL · Bootstrap · FPDF</strong></p>
-<p><a href="https://github.com/MegacodeM/GYM-SISTEM"><strong>Explorar proyecto →</strong></a></p>
-</td>
-</tr>
-</table>
-
-## 🧩 Del problema a la aplicación
-
-- **Procesos de negocio:** módulos para transacciones, suscripciones y operaciones de caja.
-- **Código organizado:** separación por capas en .NET y por modelos, vistas y controladores en PHP.
-- **Información útil:** paneles de resumen y generación de documentos.
-
----
+Desarrollo software para pequeños negocios. Me interesa que una bodega pueda seguir vendiendo sin internet y que un restaurante pueda coordinar los pedidos desde la carta hasta la entrega. También investigo cómo aplicar modelos estadísticos a datos de salud pública en el Perú.
 
 <p align="center">
-  <strong>Conoce más de mi trabajo</strong><br /><br />
-  <a href="https://github.com/MegacodeM?tab=repositories">📂 Todos mis repositorios</a>
+  <a href="https://gastrocloud-prod.marco-vargas-27.workers.dev"><strong>Ver GastroCloud en línea ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/MegacodeM">🐙 Mi perfil de GitHub</a>
+  <a href="https://github.com/MegacodeM?tab=repositories">Explorar repositorios</a>
 </p>
 
+## Proyectos destacados
+
+### GastroCloud · Pedidos para restaurantes
+
+El cliente elige platos y sigue el estado de su pedido. Desde el mismo sistema, el equipo del restaurante actualiza la carta, organiza la preparación y consulta las ventas entregadas. GastroBot responde consultas con Workers AI.
+
+**JavaScript · Cloudflare Workers · D1 · R2 · Workers AI**
+
+### Bodega Control · Android sin conexión
+
+En una sola aplicación, el vendedor puede escanear un producto, venderlo por peso, registrar un fiado y cerrar la caja en soles. Los movimientos se guardan en el teléfono con SQLite, incluso cuando se pierde la conexión. La aplicación está en pruebas.
+
+**React Native · TypeScript · Expo Router · SQLite**
+
+### Desnutrición crónica infantil · ENDES 2025
+
+Investigo cuánto aportan las variables socioeconómicas y maternas a la identificación de desnutrición crónica infantil en la selva peruana. Comparo cuatro modelos de regresión logística mediante validación cruzada por grupos y evalúo sus diferencias con curvas ROC e intervalos de confianza.
+
+**Python · pandas · NumPy · scikit-learn · Matplotlib**
+
+## Proyectos con código público
+
+| Repositorio | Qué resuelve | Tecnologías |
+| --- | --- | --- |
+| [Control de gastos](https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS) | Cada usuario organiza sus ingresos y gastos por categoría y consulta su balance en un panel gráfico. El código separa dominio, infraestructura e interfaz web. | C#, ASP.NET Core MVC, EF Core, SQL Server, Chart.js |
+| [Gestión de gimnasio](https://github.com/MegacodeM/GYM-SISTEM) | Centraliza membresías, asistencia y caja. Genera carnets en PDF con códigos QR y permite seguir el progreso de cada socio. | PHP, MySQL, Bootstrap, FPDF |
+
+## Otros proyectos
+
+- **HospedaWeb** reúne reservas, huéspedes, estadías y limpieza de habitaciones en un panel con permisos por rol.
+- **SmartKidsIA** combina juegos de lógica, seguimiento de hábitos y un asistente de voz para el aprendizaje infantil.
+- **Matrícula CETPRO** es un proyecto colaborativo de servicio social universitario para gestionar fichas de estudiantes, matrículas y constancias verificables.
+
+## Tecnologías y herramientas
+
+| Área | Herramientas que utilizo |
+| --- | --- |
+| Lenguajes | C#, TypeScript, JavaScript, PHP, Python, SQL |
+| Backend | .NET 10, ASP.NET Core MVC, Razor Pages, Identity, Entity Framework Core, Node.js |
+| Interfaces web | React, HTML5, CSS3, Tailwind CSS, Bootstrap, HTMX, jQuery, Chart.js, Lucide, Vite |
+| Android | React Native, Expo, Expo Router, Expo Camera, Secure Store |
+| Bases de datos | SQL Server, PostgreSQL, MySQL, SQLite, Cloudflare D1 |
+| Nube y despliegue | Cloudflare Workers, R2, Turnstile, Wrangler, Docker, Oracle Cloud, MonsterASP |
+| IA y análisis de datos | Google GenAI SDK, Workers AI, pandas, NumPy, scikit-learn, Matplotlib, Joblib, Jupyter, Google Colab |
+| Desarrollo y pruebas | Git, GitHub, GitHub Desktop, Visual Studio, VS Code, MSTest, Moq |
+
+<details>
+<summary><strong>Arquitectura, bibliotecas y automatización</strong></summary>
+
+- **Arquitectura de software** · MVC, arquitectura limpia, repositorios, unidad de trabajo y separación de datos por usuario.
+- **Aplicaciones web** · AutoMapper, X.PagedList, DataAnnotations, jQuery Validation, Fetch API y generación de documentos con FPDF.
+- **Automatización** · Extensiones de Chrome con Manifest V3, scripts de usuario y manipulación del DOM.
+- **Infraestructura y pruebas en evaluación para Hospedaje Vargas** · Npgsql, Redis, Docker Compose, Nginx, GitHub Actions, xUnit, Testcontainers, NetArchTest, Playwright y k6.
+
+</details>
