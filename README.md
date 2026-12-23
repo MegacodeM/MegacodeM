@@ -14,12 +14,6 @@
 
 Desarrollo software para pequeños negocios. Me interesa que una bodega pueda seguir vendiendo sin internet y que un restaurante pueda coordinar los pedidos desde la carta hasta la entrega. También investigo cómo aplicar modelos estadísticos a datos de salud pública en el Perú.
 
-<p align="center">
-  <a href="https://gastrocloud-prod.marco-vargas-27.workers.dev"><strong>Ver GastroCloud en línea ↗</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/MegacodeM?tab=repositories">Explorar repositorios</a>
-</p>
-
 ## Proyectos destacados
 
 ### GastroCloud · Pedidos para restaurantes
