@@ -1,72 +1,88 @@
-<h1 align="center">Marco Adriel · MegacodeM</h1>
-<p align="center"><strong>Desarrollo full stack · Aplicaciones móviles · Ciencia de datos</strong></p>
+<p align="center"><img src="perfil/marco.webp" width="100%" alt="Marco Adriel Vargas V. · Desarrollador full stack · .NET, React y Cloud · Ayacucho, Perú"></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" width="38" height="38" alt="C#" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" width="38" height="38" alt=".NET" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="38" height="38" alt="TypeScript" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="38" height="38" alt="React" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="38" height="38" alt="Python" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Dark.svg" width="38" height="38" alt="PHP" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="38" height="38" alt="PostgreSQL" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Cloudflare-Dark.svg" width="38" height="38" alt="Cloudflare" />
-</p>
-
-Desarrollo software para pequeños negocios. Me interesa que una bodega pueda seguir vendiendo sin internet y que un restaurante pueda coordinar los pedidos desde la carta hasta la entrega. También investigo cómo aplicar modelos estadísticos a datos de salud pública en el Perú.
+Estudio **Ingeniería de Sistemas en la UNSCH**. Desarrollo aplicaciones web y móviles para pequeños negocios e investigo cómo usar datos de salud pública para identificar la desnutrición crónica infantil en la selva peruana.
 
 ## Proyectos destacados
 
-### GastroCloud · Pedidos para restaurantes
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/gastrocloud.webp" width="100%" alt="Carta pública de GastroCloud con platos de cocina peruana">
+      <h3>GastroCloud</h3>
+      <p>El cliente consulta la carta y sigue su pedido. El restaurante coordina la preparación y la entrega.</p>
+      <p><strong>JavaScript · Cloudflare Workers · D1 · Workers AI</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/bodega.webp" width="100%" alt="Maqueta de ventas e inventario en Android">
+      <h3>Bodega Control</h3>
+      <p>App Android en pruebas para vender, registrar fiados y cerrar la caja sin conexión a internet.</p>
+      <p><strong>React Native · TypeScript · Expo · SQLite</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/endes.webp" width="100%" alt="Ilustración de la investigación sobre salud infantil en la selva peruana">
+      <h3>ENDES 2025</h3>
+      <p>Evalúo cuatro modelos de regresión logística para identificar la desnutrición crónica infantil.</p>
+      <p><strong>Python · pandas · scikit-learn · Matplotlib</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/hospedaweb.webp" width="100%" alt="Maqueta del panel de habitaciones libres y ocupadas">
+      <h3>HospedaWeb</h3>
+      <p>Recepción gestiona las reservas y estadías. El equipo de limpieza consulta sus tareas por habitación.</p>
+      <p><strong>C# · ASP.NET Core MVC · Identity · SQL Server</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/gastos.webp" width="100%" alt="Maqueta del balance mensual con gráficos de ingresos y gastos">
+      <h3><a href="https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS">Control de Gastos</a></h3>
+      <p>Cada usuario registra ingresos y gastos y consulta su balance mensual con gráficos por categoría.</p>
+      <p><strong>C# · ASP.NET Core · EF Core · Chart.js</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/cetpro.webp" width="100%" alt="Maqueta del registro de matrículas con fichas de ejemplo">
+      <h3>Matrícula CETPRO</h3>
+      <p>Proyecto en equipo de la UNSCH para registrar matrículas y emitir constancias verificables en el CETPRO Joaquín López Antay.</p>
+      <p><strong>C# · Razor Pages · HTMX · PostgreSQL · Docker</strong></p>
+    </td>
+  </tr>
+</table>
 
-El cliente elige platos y sigue el estado de su pedido. Desde el mismo sistema, el equipo del restaurante actualiza la carta, organiza la preparación y consulta las ventas entregadas. GastroBot responde consultas con Workers AI.
-
-**JavaScript · Cloudflare Workers · D1 · R2 · Workers AI**
-
-### Bodega Control · Android sin conexión
-
-En una sola aplicación, el vendedor puede escanear un producto, venderlo por peso, registrar un fiado y cerrar la caja en soles. Los movimientos se guardan en el teléfono con SQLite, incluso cuando se pierde la conexión. La aplicación está en pruebas.
-
-**React Native · TypeScript · Expo Router · SQLite**
-
-### Desnutrición crónica infantil · ENDES 2025
-
-Investigo cuánto aportan las variables socioeconómicas y maternas a la identificación de desnutrición crónica infantil en la selva peruana. Comparo cuatro modelos de regresión logística mediante validación cruzada por grupos y evalúo sus diferencias con curvas ROC e intervalos de confianza.
-
-**Python · pandas · NumPy · scikit-learn · Matplotlib**
-
-### HospedaWeb · Gestión de hospedajes
-
-El personal de recepción registra huéspedes, gestiona reservas y consulta las estadías. El equipo de limpieza organiza sus tareas en el mismo sistema. Cada usuario accede a las funciones de su rol.
-
-**C# · ASP.NET Core MVC · Identity · Entity Framework Core · SQL Server**
-
-### [Control de Gastos](https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS) · Finanzas personales
-
-Cada usuario organiza sus ingresos y gastos por categoría y consulta su balance en un panel gráfico. Separé la lógica financiera, el acceso a datos y la interfaz web para facilitar las pruebas.
-
-**C# · ASP.NET Core MVC · Entity Framework Core · SQL Server · Chart.js**
-
-### Matrícula CETPRO · Servicio social universitario
-
-Colaboro con un equipo de la UNSCH en el sistema de matrícula del CETPRO Joaquín López Antay, en Ayacucho. El personal gestiona fichas de estudiantes, registra matrículas y emite constancias con un código de verificación.
-
-**C# · ASP.NET Core · Razor Pages · HTMX · PostgreSQL · Docker**
+_GastroCloud muestra su carta pública. Las demás imágenes son ilustraciones o maquetas con datos de ejemplo._
 
 ## Tecnologías y herramientas
+
+<p align="center"><strong>Lenguajes</strong><br>
+<img src="perfil/lenguajes.png" width="287" alt="C#, TypeScript, JavaScript, PHP, Python, Java y C++" title="C#, TypeScript, JavaScript, PHP, Python, Java y C++"></p>
+
+<p align="center"><strong>Interfaces web</strong><br>
+<img src="perfil/web.png" width="245" alt="React, HTML5, CSS3, Tailwind CSS, Bootstrap y Vite" title="React, HTML5, CSS3, Tailwind CSS, Bootstrap y Vite"></p>
+
+<p align="center"><strong>Backend y nube</strong><br>
+<img src="perfil/backend.png" width="161" alt=".NET, Node.js, Cloudflare y Docker" title=".NET, Node.js, Cloudflare y Docker"></p>
+
+<p align="center"><strong>Bases de datos</strong><br>
+<img src="perfil/datos.png" width="161" alt="PostgreSQL, MySQL, SQLite y Supabase" title="PostgreSQL, MySQL, SQLite y Supabase"></p>
+
+<p align="center"><strong>Desarrollo</strong><br>
+<img src="perfil/herramientas.png" width="161" alt="Git, GitHub, Visual Studio y VS Code" title="Git, GitHub, Visual Studio y VS Code"></p>
+
+<details>
+<summary><strong>Ver tecnologías por área y prácticas de desarrollo</strong></summary>
 
 | Área | Herramientas que utilizo |
 | --- | --- |
 | Lenguajes | C#, TypeScript, JavaScript, PHP, Python, SQL |
 | Backend | .NET 10, ASP.NET Core MVC, Razor Pages, Identity, Entity Framework Core, Node.js |
 | Interfaces web | React, HTML5, CSS3, Tailwind CSS, Bootstrap, HTMX, jQuery, Chart.js, Lucide, Vite |
-| Android | React Native, Expo, Expo Router, Expo Camera, Secure Store |
-| Bases de datos | SQL Server, PostgreSQL, MySQL, SQLite, Cloudflare D1 |
+| Android | React Native, Expo, Expo Router, Expo Camera, Secure Store, EAS |
+| Bases de datos | SQL Server, PostgreSQL, MySQL, SQLite, Cloudflare D1, Supabase |
 | Nube y despliegue | Cloudflare Workers, R2, Turnstile, Wrangler, Docker, Oracle Cloud, MonsterASP |
 | IA y análisis de datos | Google GenAI SDK, Workers AI, pandas, NumPy, scikit-learn, Matplotlib, Joblib, Jupyter, Google Colab |
 | Desarrollo y pruebas | Git, GitHub, GitHub Desktop, Visual Studio, VS Code, MSTest, Moq |
 
-<details>
-<summary><strong>Arquitectura, bibliotecas y automatización</strong></summary>
+**Arquitectura, bibliotecas y automatización**
 
 - **Arquitectura de software** · MVC, arquitectura limpia, repositorios, unidad de trabajo y separación de datos por usuario.
 - **Aplicaciones web** · AutoMapper, X.PagedList, DataAnnotations, jQuery Validation, Fetch API y generación de documentos con FPDF.
