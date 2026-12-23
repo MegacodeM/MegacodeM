@@ -1,6 +1,6 @@
 <p align="center"><img src="perfil/marco.webp" width="100%" alt="Marco Adriel Vargas V. · Desarrollador full stack · .NET, React y Cloud · Ayacucho, Perú"></p>
 
-Estudio **Ingeniería de Sistemas en la UNSCH**. Desarrollo aplicaciones web y móviles para pequeños negocios e investigo cómo usar datos de salud pública para identificar la desnutrición crónica infantil en la selva peruana.
+Soy estudiante de **Ingeniería de Sistemas en la Universidad Nacional de San Cristóbal de Huamanga (UNSCH)**, con experiencia en desarrollo de aplicaciones web y móviles, sistemas de gestión empresarial y soluciones en la nube. Me apasionan la arquitectura de software, la inteligencia artificial y la ciencia de datos. Busco crear soluciones tecnológicas que respondan a necesidades reales y aportar valor a través del desarrollo de software.
 
 ## Proyectos destacados
 
@@ -36,7 +36,7 @@ Estudio **Ingeniería de Sistemas en la UNSCH**. Desarrollo aplicaciones web y m
   <tr>
     <td width="50%" valign="top">
       <img src="perfil/gastos.webp" width="100%" alt="Maqueta del balance mensual con gráficos de ingresos y gastos">
-      <h3><a href="https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS">Control de Gastos</a></h3>
+      <h3>Control de Gastos</h3>
       <p>Cada usuario registra ingresos y gastos y consulta su balance mensual con gráficos por categoría.</p>
       <p><strong>C# · ASP.NET Core · EF Core · Chart.js</strong></p>
     </td>
