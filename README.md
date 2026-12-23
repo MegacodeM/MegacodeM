@@ -49,7 +49,71 @@ Soy estudiante de **Ingeniería de Sistemas en la Universidad Nacional de San Cr
   </tr>
 </table>
 
-_GastroCloud muestra su carta pública. Las demás imágenes son ilustraciones o maquetas con datos de ejemplo._
+<details>
+<summary><strong>Ver más proyectos (8)</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/smartkids.webp" width="100%" alt="Juego de secuencias con figuras geométricas">
+      <h3>SmartKidsIA</h3>
+      <p>Prototipo educativo que combina juegos de lógica, seguimiento de hábitos y un asistente de voz.</p>
+      <p><strong>React · TypeScript · Google GenAI</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/gym.webp" width="100%" alt="Panel de asistencia y membresías con datos de ejemplo">
+      <h3>Gestión de gimnasio</h3>
+      <p>El personal registra asistencias, gestiona membresías y genera carnets con códigos QR.</p>
+      <p><strong>PHP · MySQL · Bootstrap · FPDF</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/cafe.webp" width="100%" alt="Ilustración de una taza de café de Kimbiri">
+      <h3>Café Marco A</h3>
+      <p>Sitio web para una cafetería de Kimbiri con carta, galería, historia del negocio y ubicación.</p>
+      <p><strong>React · TypeScript · Tailwind CSS · Vite</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/grafos.webp" width="100%" alt="Grafo con la ruta más corta marcada en verde">
+      <h3>Simulador de grafos</h3>
+      <p>Proyecto académico para comparar recorridos en anchura y profundidad y calcular rutas con el algoritmo de Dijkstra.</p>
+      <p><strong>Python · Matplotlib</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/portafolio.webp" width="100%" alt="Vista de la portada del sitio personal">
+      <h3>Portafolio web</h3>
+      <p>Organicé mis proyectos en fichas con filtros por área y una navegación adaptada a celulares y computadoras.</p>
+      <p><strong>HTML · CSS · JavaScript</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/pase.webp" width="100%" alt="Ilustración de un pase de comedor universitario">
+      <h3>Pase semanal</h3>
+      <p>Extensión personal para consultar la disponibilidad de tickets del comedor universitario y preparar la compra. El usuario completa el pago.</p>
+      <p><strong>JavaScript · Chrome Manifest V3</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="perfil/vargas.webp" width="100%" alt="Diagrama de las tecnologías previstas para el hospedaje">
+      <h3>Hospedaje Vargas</h3>
+      <p>Proyecto académico en fase inicial. Diseñé la arquitectura de un sistema de reservas y preparé la base del servidor y la interfaz.</p>
+      <p><strong>ASP.NET Core · React · TypeScript</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="perfil/demo.webp" width="100%" alt="Ejemplo de una consulta a una API desde React">
+      <h3>Demo de Sistemas</h3>
+      <p>Aplicación de práctica para conectar una interfaz de React con una API y mostrar la respuesta en pantalla.</p>
+      <p><strong>React · TypeScript · Vite · Cloudflare</strong></p>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+_GastroCloud y Portafolio web muestran capturas reales. Las demás imágenes son ilustraciones o maquetas con datos de ejemplo._
 
 ## Tecnologías y herramientas
 
