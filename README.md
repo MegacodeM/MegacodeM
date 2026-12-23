@@ -34,18 +34,23 @@ Investigo cuánto aportan las variables socioeconómicas y maternas a la identif
 
 **Python · pandas · NumPy · scikit-learn · Matplotlib**
 
-## Proyectos con código público
+### HospedaWeb · Gestión de hospedajes
 
-| Repositorio | Qué resuelve | Tecnologías |
-| --- | --- | --- |
-| [Control de gastos](https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS) | Cada usuario organiza sus ingresos y gastos por categoría y consulta su balance en un panel gráfico. El código separa dominio, infraestructura e interfaz web. | C#, ASP.NET Core MVC, EF Core, SQL Server, Chart.js |
-| [Gestión de gimnasio](https://github.com/MegacodeM/GYM-SISTEM) | Centraliza membresías, asistencia y caja. Genera carnets en PDF con códigos QR y permite seguir el progreso de cada socio. | PHP, MySQL, Bootstrap, FPDF |
+El personal de recepción registra huéspedes, gestiona reservas y consulta las estadías. El equipo de limpieza organiza sus tareas en el mismo sistema. Cada usuario accede a las funciones de su rol.
 
-## Otros proyectos
+**C# · ASP.NET Core MVC · Identity · Entity Framework Core · SQL Server**
 
-- **HospedaWeb** reúne reservas, huéspedes, estadías y limpieza de habitaciones en un panel con permisos por rol.
-- **SmartKidsIA** combina juegos de lógica, seguimiento de hábitos y un asistente de voz para el aprendizaje infantil.
-- **Matrícula CETPRO** es un proyecto colaborativo de servicio social universitario para gestionar fichas de estudiantes, matrículas y constancias verificables.
+### [Control de Gastos](https://github.com/MegacodeM/SISTEMA-DE-CONTROL-DE-GASTOS) · Finanzas personales
+
+Cada usuario organiza sus ingresos y gastos por categoría y consulta su balance en un panel gráfico. Separé la lógica financiera, el acceso a datos y la interfaz web para facilitar las pruebas.
+
+**C# · ASP.NET Core MVC · Entity Framework Core · SQL Server · Chart.js**
+
+### Matrícula CETPRO · Servicio social universitario
+
+Colaboro con un equipo de la UNSCH en el sistema de matrícula del CETPRO Joaquín López Antay, en Ayacucho. El personal gestiona fichas de estudiantes, registra matrículas y emite constancias con un código de verificación.
+
+**C# · ASP.NET Core · Razor Pages · HTMX · PostgreSQL · Docker**
 
 ## Tecnologías y herramientas
 
@@ -66,6 +71,6 @@ Investigo cuánto aportan las variables socioeconómicas y maternas a la identif
 - **Arquitectura de software** · MVC, arquitectura limpia, repositorios, unidad de trabajo y separación de datos por usuario.
 - **Aplicaciones web** · AutoMapper, X.PagedList, DataAnnotations, jQuery Validation, Fetch API y generación de documentos con FPDF.
 - **Automatización** · Extensiones de Chrome con Manifest V3, scripts de usuario y manipulación del DOM.
-- **Infraestructura y pruebas en evaluación para Hospedaje Vargas** · Npgsql, Redis, Docker Compose, Nginx, GitHub Actions, xUnit, Testcontainers, NetArchTest, Playwright y k6.
+- **Infraestructura y pruebas en evaluación** · Npgsql, Redis, Docker Compose, Nginx, GitHub Actions, xUnit, Testcontainers, NetArchTest, Playwright y k6.
 
 </details>
