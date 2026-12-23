@@ -99,8 +99,8 @@ Soy estudiante de **Ingeniería de Sistemas en la Universidad Nacional de San Cr
     <td width="50%" valign="top">
       <img src="perfil/vargas.webp" width="100%" alt="Diagrama de las tecnologías previstas para el hospedaje">
       <h3>Hospedaje Vargas</h3>
-      <p>Proyecto académico en fase inicial. Diseñé la arquitectura de un sistema de reservas y preparé la base del servidor y la interfaz.</p>
-      <p><strong>ASP.NET Core · React · TypeScript</strong></p>
+      <p>Demo académica en Microsoft Azure con un catálogo de 25 habitaciones, fotografías y un panel de administración.</p>
+      <p><strong>ASP.NET Core · React · Microsoft Azure</strong></p>
     </td>
     <td width="50%" valign="top">
       <img src="perfil/demo.webp" width="100%" alt="Ejemplo de una consulta a una API desde React">
@@ -124,7 +124,7 @@ _GastroCloud y Portafolio web muestran capturas reales. Las demás imágenes son
 <img src="perfil/web.png" width="245" alt="React, HTML5, CSS3, Tailwind CSS, Bootstrap y Vite" title="React, HTML5, CSS3, Tailwind CSS, Bootstrap y Vite"></p>
 
 <p align="center"><strong>Backend y nube</strong><br>
-<img src="perfil/backend.png" width="161" alt=".NET, Node.js, Cloudflare y Docker" title=".NET, Node.js, Cloudflare y Docker"></p>
+<img src="perfil/backend.png" width="245" alt=".NET, Node.js, Microsoft Azure, AWS, Cloudflare y Docker" title=".NET, Node.js, Microsoft Azure, AWS, Cloudflare y Docker"></p>
 
 <p align="center"><strong>Bases de datos</strong><br>
 <img src="perfil/datos.png" width="161" alt="PostgreSQL, MySQL, SQLite y Supabase" title="PostgreSQL, MySQL, SQLite y Supabase"></p>
@@ -142,7 +142,7 @@ _GastroCloud y Portafolio web muestran capturas reales. Las demás imágenes son
 | Interfaces web | React, HTML5, CSS3, Tailwind CSS, Bootstrap, HTMX, jQuery, Chart.js, Lucide, Vite |
 | Android | React Native, Expo, Expo Router, Expo Camera, Secure Store, EAS |
 | Bases de datos | SQL Server, PostgreSQL, MySQL, SQLite, Cloudflare D1, Supabase |
-| Nube y despliegue | Cloudflare Workers, R2, Turnstile, Wrangler, Docker, Oracle Cloud, MonsterASP |
+| Nube y despliegue | Microsoft Azure, Amazon Web Services (AWS), Cloudflare Workers, R2, Turnstile, Wrangler, Docker, Oracle Cloud, MonsterASP |
 | IA y análisis de datos | Google GenAI SDK, Workers AI, pandas, NumPy, scikit-learn, Matplotlib, Joblib, Jupyter, Google Colab |
 | Desarrollo y pruebas | Git, GitHub, GitHub Desktop, Visual Studio, VS Code, MSTest, Moq |
 
